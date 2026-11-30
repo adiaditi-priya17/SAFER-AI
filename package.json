@@ -1,0 +1,18 @@
+{
+  "name": "safer-ai-workspace",
+  "version": "1.0.0",
+  "description": "Orchestrator workspace for SAFER-AI cross-border payment platform",
+  "private": true,
+  "scripts": {
+    "install-all": "npm install --prefix server && npm install --prefix client",
+    "build-client": "npm run build --prefix client",
+    "dev-server": "npm run dev --prefix server",
+    "dev-client": "npm run dev --prefix client",
+    "dev": "npx concurrently --kill-others \"npm run dev-server\" \"npm run dev-client\"",
+    "start-server": "npm run start --prefix server",
+    "start": "npm run start-server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
